@@ -1,0 +1,6 @@
+data/*.dta
+*.dta
+*.log
+*.smcl
+output/
+.DS_Store
